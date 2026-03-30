@@ -1,0 +1,4 @@
+# Telemedicine and Remote Monitoring
+
+Telemedicine allows healthcare providers to consult with patients remotely using video and data sync.
+It is crucial for providing medical care in rural areas or during global health crises.
