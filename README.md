@@ -5,3 +5,4 @@ This repository contains my personal notes on Biomedical and Computer Engineerin
 ## Topics Covered
 - [ECG Processing](ecg-notes.txt)
 - [AI in Medicine](ai-med.txt)
+- [Telemedicine](telemedicine.txt)
