@@ -3,3 +3,6 @@
 ECG measures the electrical activity of the heart over time.
 It is essential for diagnosing arrhythmias and other cardiac conditions.
 
+## Key Components
+- P wave: represents atrial depolarization.
+- QRS complex: represents ventricular depolarization.
