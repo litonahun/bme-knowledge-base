@@ -1,0 +1,4 @@
+# AI and Machine Learning in Medicine
+
+Artificial Intelligence is used to analyze medical images and predict patient outcomes.
+Machine learning models can detect patterns in ECG data faster than human observation.
